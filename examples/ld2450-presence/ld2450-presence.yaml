@@ -1,0 +1,36 @@
+esphome:
+  name: ld2450-presence
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+logger:
+api:
+  encryption:
+    key: !secret api_encryption_key
+ota:
+  - platform: esphome
+    password: !secret ota_password
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+uart:
+  id: radar_uart
+  tx_pin: GPIO17
+  rx_pin: GPIO16
+  baud_rate: 256000
+  parity: NONE
+  stop_bits: 1
+ld2450:
+  id: radar
+  uart_id: radar_uart
+binary_sensor:
+  - platform: ld2450
+    ld2450_id: radar
+    has_target:
+      name: Presence
+sensor:
+  - platform: ld2450
+    ld2450_id: radar
+    target_count:
+      name: Target count
