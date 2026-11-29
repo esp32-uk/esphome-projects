@@ -1,3 +1,6 @@
+# esp32.co.uk | PZEM-004T energy monitoring
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-pzem-004t-energy-monitor-esphome-mqtt/
+
 esphome:
   name: pzem004t-energy
 esp32:
