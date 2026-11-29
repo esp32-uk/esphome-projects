@@ -1,3 +1,6 @@
+# esp32.co.uk | DS18B20 temperature monitor
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-ds18b20-with-home-assistant-esphome-mqtt-complete-2025-guide/
+
 esphome:
   name: ds18b20-temperature
 esp32:
