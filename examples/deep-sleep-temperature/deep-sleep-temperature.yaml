@@ -1,3 +1,6 @@
+# esp32.co.uk | Battery sensor with deep sleep
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-battery-powered-sensors-deep-sleep-low-power-design-guide/
+
 esphome:
   name: deep-sleep-temperature
 esp32:
