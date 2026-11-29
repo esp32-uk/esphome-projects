@@ -1,3 +1,6 @@
+# esp32.co.uk | ESP32 Bluetooth proxy
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-bluetooth-proxy-for-home-assistant-full-2025-guide-esphome-method/
+
 esphome:
   name: bluetooth-proxy
 esp32:
