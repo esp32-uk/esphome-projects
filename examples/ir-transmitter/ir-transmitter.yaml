@@ -1,3 +1,6 @@
+# esp32.co.uk | ESP32 infrared transmitter
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-ir-blaster-for-tv-ac-control-with-home-assistant-esphome-mqtt/
+
 esphome:
   name: ir-transmitter
 esp32:
