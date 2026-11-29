@@ -1,3 +1,6 @@
+# esp32.co.uk | LD2410 presence sensor
+# Hardware, wiring and full tutorial: https://esp32.co.uk/esp32-ld2410-mmwave-presence-sensor-with-home-assistant/
+
 esphome:
   name: ld2410-presence
 esp32:
