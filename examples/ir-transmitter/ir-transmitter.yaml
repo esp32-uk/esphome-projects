@@ -1,0 +1,26 @@
+esphome:
+  name: ir-transmitter
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+logger:
+api:
+  encryption:
+    key: !secret api_encryption_key
+ota:
+  - platform: esphome
+    password: !secret ota_password
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+remote_transmitter:
+  pin: GPIO26
+  carrier_duty_percent: 50%
+button:
+  - platform: template
+    name: Send example NEC command
+    on_press:
+      - remote_transmitter.transmit_nec:
+          address: 0x00FF
+          command: 0x12ED
